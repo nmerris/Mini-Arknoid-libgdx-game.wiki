@@ -3,7 +3,7 @@ I wanted to make this game as fun as possible.  I quickly realized that just all
 To correct this, I did 3 things
 * Added dynamic 'bouncing' logic when the ball hits your character
 * Added pinball style flippers to your character, so you can whack the ball OR just let it bounce off
-* never allow the ball to travel perfectly horizontal or vertical
+* never allow the ball to travel perfectly horizontally or vertically
 
 **Dynamic bouncing**   
 The trajectory of the ball bounce depends on how far from the center line the ball hits your character.  I used right triangle geometry to change the outgoing angle: the farther from the center line, the more extreme the change in angle.  I was trying to emulate the behavior of the old school [Arkanoid](https://en.wikipedia.org/wiki/Arkanoid) game.
