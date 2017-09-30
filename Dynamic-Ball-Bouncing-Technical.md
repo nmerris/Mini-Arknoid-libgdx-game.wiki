@@ -5,5 +5,5 @@ To correct this, I did two things
 * Added pinball style flippers to your character, so you can whack the ball OR just let it bounce off
 
 **Dynamic bouncing**   
-The trajectory of the ball bounce depends on how far from the center line the ball hits your character.  I used right triangle geometry to change the outgoing angle: the farther from the center line, the more extreme the change in angle.  I was trying to emulate the behavior of the old school [Arknoid](https://en.wikipedia.org/wiki/Arakanoid) game.
+The trajectory of the ball bounce depends on how far from the center line the ball hits your character.  I used right triangle geometry to change the outgoing angle: the farther from the center line, the more extreme the change in angle.  I was trying to emulate the behavior of the old school [Arkanoid](https://en.wikipedia.org/wiki/Arkanoid) game.
 
