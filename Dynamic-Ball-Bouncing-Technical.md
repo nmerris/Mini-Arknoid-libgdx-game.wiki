@@ -1,4 +1,4 @@
-I wanted to make this game as fun as possible.  I quickly realized that just allowing the ball to bounce off of objects without altering it's trajectory, was no fun, and the ball would end up getting stuck going perfectly horizontal at times.
+I wanted to make this game as fun as possible.  I quickly realized that just allowing the ball to bounce off of objects without altering it's trajectory was no fun, and the ball would end up getting stuck going perfectly horizontal at times.
 
 To correct this, I did two things
 * Added dynamic 'bouncing' logic when the ball hits your character
