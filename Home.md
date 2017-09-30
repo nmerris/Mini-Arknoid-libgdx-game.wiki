@@ -4,8 +4,8 @@ When I decided to teach myself Java, I wrote a few Hello World type apps, then I
 There are two reasons I decided to do this
 * Fun!  I have dreamed of writing my own video game since I was a child.
 * I wanted to use external libraries and force myself to move away from console output based programs.
-    libgdx open source gaming engine
-    bundled box2d open source physics engine
+1.     libgdx open source gaming engine
+2.     bundled box2d open source physics engine
 
 ## [Here is a video of me playing this game!](https://youtu.be/SpdUPtX0Wdk)
 
