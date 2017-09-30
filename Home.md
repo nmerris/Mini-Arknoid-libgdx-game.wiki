@@ -4,10 +4,12 @@ When I decided to teach myself Java, I wrote a few Hello World type apps, then I
 There are two reasons I decided to do this
 * Fun!  I have dreamed of writing my own video game since I was a child.
 * I wanted to use external libraries and force myself to move away from console output based programs.
+    libgdx open source gaming engine
+    bundled box2d open source physics engine
 
 ## [Here is a video of me playing this game!](https://youtu.be/SpdUPtX0Wdk)
 
-It is _far_ from finished: the sprites do not all have textures, for example your character's flippers are just outlines, and the projectile weapons you can shoot are also just outlines.  The physics engine (box2d) force lines are also visible.
+It is _far_ from finished: the sprites do not all have textures, for example your character's flippers are just outlines, and the projectile weapons you can shoot are also just outlines.  The physics engine force lines are also visible.
 
 That being said, it is fully functional!  Some highlights:
 * Sound effects
