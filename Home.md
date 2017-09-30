@@ -7,7 +7,8 @@ There are two reasons I decided to do this
 
 External libraries I used
 * [libgdx open source gaming engine](https://libgdx.badlogicgames.com/documentation.html)
-* bundled [box2d open source physics engine](http://box2d.org/) 
+* bundled [box2d open source physics engine](http://box2d.org/)
+* [Google's Gson](https://github.com/google/gson) to load JSON formatted level data
 
 ## [Here is a video of me playing this game!](https://youtu.be/SpdUPtX0Wdk)
 
