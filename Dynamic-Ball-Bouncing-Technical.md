@@ -7,3 +7,6 @@ To correct this, I did two things
 **Dynamic bouncing**   
 The trajectory of the ball bounce depends on how far from the center line the ball hits your character.  I used right triangle geometry to change the outgoing angle: the farther from the center line, the more extreme the change in angle.  I was trying to emulate the behavior of the old school [Arkanoid](https://en.wikipedia.org/wiki/Arkanoid) game.
 
+Below: some of the code I wrote to manipulate the ball bounce back angles
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506775690/Screenshot_from_2017-09-30_08-47-08_kxfoel.png)
+
