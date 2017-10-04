@@ -21,6 +21,6 @@ That being said, it is fully functional!  Some highlights:
 * Keeps life count: video above is in test mode, so it starts with 180 lives, but you will 'die' if you run out
 * Loads levels from JSON files
 
-Below: a bomb bonus items drops while your character's flippers are actuated
+Below: a bomb bonus item drops while your character's flippers are actuated
 ![](http://res.cloudinary.com/umechan-cloud/image/upload/v1506774955/Screenshot_from_2017-09-30_08-35-34_ivgtht.png)
 
